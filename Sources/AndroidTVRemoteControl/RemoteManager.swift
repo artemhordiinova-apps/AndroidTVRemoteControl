@@ -130,6 +130,7 @@ public class RemoteManager {
         case .preparing:
             remoteState = .connectionPrepairing
         case .ready:
+            data.removeAll()
             remoteState = .connected
             receive()
         case .failed(let error):
